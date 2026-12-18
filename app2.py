@@ -343,8 +343,6 @@ def main():
     df_pecvd, df_waf, df_recipe = get_all_dataset()
     menu = st.sidebar.radio("렛유인", MENUS)
 
-    _, center, _ = st.columns([1, 6, 1])
-    with center:
         if menu == MENUS[0]:
             render_eda(menu, df_pecvd, df_waf, df_recipe)
         elif menu == MENUS[1]:
