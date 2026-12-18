@@ -4,6 +4,7 @@ import streamlit as st
 from streamlit.web import cli as stcli
 import project2 as pj2
 
+'''
 # OS별 한글 폰트 자동 설정
 system_name = platform.system()
 
@@ -22,6 +23,7 @@ else:  # Linux (Streamlit Cloud 등)
 # 마이너스 기호 깨짐 방지
 plt.rcParams['axes.unicode_minus'] = False
 st.set_page_config(page_title='letuin', layout='wide')
+'''
 
 MENUS = [
     "1.EDA (데이터 탐색)",
