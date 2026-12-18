@@ -343,24 +343,25 @@ def main():
     df_pecvd, df_waf, df_recipe = get_all_dataset()
     menu = st.sidebar.radio("렛유인", MENUS)
 
-        if menu == MENUS[0]:
-            render_eda(menu, df_pecvd, df_waf, df_recipe)
-        elif menu == MENUS[1]:
-            render_wafer_coord(menu, df_waf)
-        elif menu == MENUS[2]:
-            render_wafer_heatmap(menu, df_waf)
-        elif menu == MENUS[3]:
-            render_anova(menu, df_waf)
-        elif menu == MENUS[4]:
-            render_eqp_setting(df_recipe)
-        elif menu == MENUS[5]:
-            render_main_effect(df_recipe, df_waf)
-        elif menu == MENUS[6]:
-            render_factor_screening(menu, df_recipe)
-        elif menu == MENUS[7]:
-            render_ols(df_recipe)
-        elif menu == MENUS[8]:
-            render_optimal_recipe(menu, df_recipe)
+    if menu == MENUS[0]:
+        render_eda(menu, df_pecvd, df_waf, df_recipe)
+    elif menu == MENUS[1]:
+        render_wafer_coord(menu, df_waf)
+    elif menu == MENUS[2]:
+        render_wafer_heatmap(menu, df_waf)
+    elif menu == MENUS[3]:
+        render_anova(menu, df_waf)
+    elif menu == MENUS[4]:
+        render_eqp_setting(df_recipe)
+    elif menu == MENUS[5]:
+        render_main_effect(df_recipe, df_waf)
+    elif menu == MENUS[6]:
+        render_factor_screening(menu, df_recipe)
+    elif menu == MENUS[7]:
+        render_ols(df_recipe)
+    elif menu == MENUS[8]:
+        render_optimal_recipe(menu, df_recipe)
+
 
 
 if __name__ == "__main__":
