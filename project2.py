@@ -566,12 +566,12 @@ def plot_ols(df_result, coeff_df, target, r2):
     ax1.plot([lo, hi], [lo, hi], color='red', linestyle='--', linewidth=2.5, zorder=2)
     ax1.set_xlabel(f'Actual {target}')
     ax1.set_ylabel(f'Predicted {target}')
-    ax1.set_title(f'3) Model fit: actual vs predicted (R2: {r2:.3f})', fontsize=12)
-
+    ax1.set_title(f'Model fit: actual vs predicted (R2: {r2:.3f})', fontsize=12)
+    
     coef = coeff_df['Coefficient'].drop('const', errors='ignore').sort_values()
     ax2.barh(coef.index, coef.values, color='skyblue', height=0.5)
     ax2.set_xlabel('Coefficient Value')
-    ax2.set_title('4) Factor importance (Standardized Coef)', fontsize=12)
+    ax2.set_title('Factor importance (Standardized Coef)', fontsize=12)
 
     fig.tight_layout()
     return fig
