@@ -2,7 +2,7 @@ import sys
 import pandas as pd
 import streamlit as st
 from streamlit.web import cli as stcli
-import project2_final as pj2
+import project2 as pj2
 
 st.set_page_config(page_title='letuin', layout='wide')
 
