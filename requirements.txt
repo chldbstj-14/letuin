@@ -8,3 +8,8 @@ scikit-learn
 statsmodels
 openpyxl==3.1.5
 plotly
+
+altair
+xgboost
+lightgbm
+joblib
